@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider</title>
+</head>
+<body>
+    
+<section>
+    <img src="Images/image1.png" alt="image1" class="my-slides" style="height: 500px;">
+    <img src="Images/image2.png" alt="image2" class="my-slides" style="height: 500px;">
+    <img src="Images/image3.png" alt="image2" class="my-slides" style="height: 500px;">
+</section>
+
+
+<script>
+
+var myIndex=0
+carousel()
+
+function carousel()
+{
+    var i;
+    var x=document.getElementsByClassName("my-slides");
+    for(i=0; i<x.length;i++)
+     {
+        x[i].style.display="none";
+     }
+
+     myIndex++;
+     if(myIndex>x.length) {myIndex=1}
+     x[myIndex-1].style.display="block";
+     setTimeout(carousel,1000);
+    
+}
+
+</script>
+
+</body>
+</html>
